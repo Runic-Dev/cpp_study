@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/runic/code/runic_dev/embedded/hello_world/build",
+  "command": "/usr/bin/c++ -DDOCTEST_CONFIG_IMPLEMENT_WITH_MAIN -I/Users/runic/code/runic_dev/embedded/hello_world/include -I/Users/runic/code/runic_dev/embedded/hello_world/build/_deps/doctest-src -O3 -DNDEBUG -std=c++20 -o CMakeFiles/hello_world_tests.dir/tests.cpp.o -c /Users/runic/code/runic_dev/embedded/hello_world/tests.cpp",
+  "file": "/Users/runic/code/runic_dev/embedded/hello_world/tests.cpp",
+  "output": "CMakeFiles/hello_world_tests.dir/tests.cpp.o"
+},
+{
+  "directory": "/Users/runic/code/runic_dev/embedded/hello_world/build/_deps/doctest-build",
+  "command": "/usr/bin/c++ -DDOCTEST_CONFIG_IMPLEMENT_WITH_MAIN -I/Users/runic/code/runic_dev/embedded/hello_world/build/_deps/doctest-src -O3 -DNDEBUG -std=c++11 -o CMakeFiles/doctest_with_main.dir/doctest/parts/doctest.cpp.o -c /Users/runic/code/runic_dev/embedded/hello_world/build/_deps/doctest-src/doctest/parts/doctest.cpp",
+  "file": "/Users/runic/code/runic_dev/embedded/hello_world/build/_deps/doctest-src/doctest/parts/doctest.cpp",
+  "output": "_deps/doctest-build/CMakeFiles/doctest_with_main.dir/doctest/parts/doctest.cpp.o"
+}
+]

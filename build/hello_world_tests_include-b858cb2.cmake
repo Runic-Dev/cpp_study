@@ -1,0 +1,5 @@
+if(EXISTS "/Users/runic/code/runic_dev/embedded/hello_world/build/hello_world_tests_tests-b858cb2.cmake")
+  include("/Users/runic/code/runic_dev/embedded/hello_world/build/hello_world_tests_tests-b858cb2.cmake")
+else()
+  add_test(hello_world_tests_NOT_BUILT-b858cb2 hello_world_tests_NOT_BUILT-b858cb2)
+endif()

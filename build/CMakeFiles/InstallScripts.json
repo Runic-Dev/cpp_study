@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/runic/code/runic_dev/embedded/hello_world/build/cmake_install.cmake",
+		"/Users/runic/code/runic_dev/embedded/hello_world/build/_deps/doctest-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
